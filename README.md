@@ -116,3 +116,7 @@ python3 -m unittest discover -s tests -v
 ## License
 
 AGPL-3.0-or-later. See [LICENSE](LICENSE).
+
+---
+
+Built by [Kai Karlstrom](https://kaikarlstrom.com). Full portfolio map: [github.com/kkrlstrm](https://github.com/kkrlstrm).
